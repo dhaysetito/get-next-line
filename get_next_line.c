@@ -86,7 +86,7 @@ static char	*read_and_join(int fd, char *stash)
 	ssize_t	bytes;
 	char	*tmp;
 
-	buffer = calloc(BUFFER_SIZE + 1, sizeof(char));
+	buffer = ft_calloc(BUFFER_SIZE + 1, sizeof(char));
 	if (!buffer)
 		return (NULL);
 	bytes = 1;
